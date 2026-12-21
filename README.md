@@ -6,8 +6,11 @@
 [![Paper](https://img.shields.io/badge/arXiv-2506.16644-b31b1b.svg)](https://arxiv.org/abs/2506.16644)
 [![ACL 2025](https://img.shields.io/badge/ACL-2025-blue.svg)](https://2025.aclweb.org/)
 [![Dataset](https://img.shields.io/badge/Dataset-Coming%20Soon-orange.svg)]()
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 </div>
+
+MITNC-1.0 covers only Eren Akbiyik's own repository contributions, not the research, paper or abstract, linked materials or announced datasets. Other contributors' work and separately licensed material retain their prior terms. See [license scope](LICENSE).
 
 This repository will host the code and evaluation datasets for our paper **"Semantic Outlier Removal with Embedding Models and LLMs"**, accepted at ACL 2025. It includes the implementation of our novel content extraction method, **SORE**, and the SORE-SMALL and SORE-LARGE datasets used for evaluation.
 
